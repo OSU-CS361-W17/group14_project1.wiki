@@ -1,6 +1,8 @@
 Edit this page and add some user stories so we can start dividing up the tasks.
 
 As a user I want to be able to place my ships wherever I want so that I have freedom within the game.
+- Conversation: If the ship is vertical it will start from the top. If the ship is horizontal it will start from the left.
+- Confirmation:
 
 As a user I want to be able to start a new game so that I can play again.
 
