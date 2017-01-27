@@ -13,5 +13,5 @@ As a user I want to be able to fire at my opponent so that I can do something du
 - Confirmation: Run a unit test to shoot at an empty space and to sink a ship on the static testing board. check expected results for success.
 
 As a user I want an AI so that I have something to play against.
-- Conversation: Initial AI will solely operate off random number generator. Check if it has already fired there and fire somewhere else if true. Place ships randomly, no intersections. 
-- Confirmation: 
+- Conversation: Initial AI will solely operate off random number generator. Check if it has already fired there and fire somewhere else if true. Place ships randomly. 
+- Confirmation: Turns are properly cycled and the view is updated by the AI's move.
