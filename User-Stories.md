@@ -1,5 +1,3 @@
-Edit this page and add some user stories so we can start dividing up the tasks.
-
 As a user I want to be able to place my ships wherever I want on the user’s board so that I have freedom within the game.
 - Conversation: If the ship is vertical it will start from the top. If the ship is horizontal it will start from the left. Ships cannot be placed outside of the board. Ships cannot intersect. You can only one of each type of ship per game. You must place all ships. Ships are reset after game is over.
 - Confirmation: Test manual ship placement by the user placing all of the ships and having the board update in the view with the correct ship locations. 
