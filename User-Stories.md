@@ -8,9 +8,9 @@ As a user I want to be able to fire at my opponent so that I can advance the gam
 
 As a user I want a primitive AI that will place its own ships so that I have ships to fire at.
 Place ships randomly. 
+
+As a user, I would like a primitive AI that will be able to fire on my ships so that we have a fair game.
+
 -Conversation: AI will solely operate off of a random number generator. Check if it has already fired in that space and fire somewhere else if true. Check if random number generator is operating within the range of the 10 by 10 board.
 
 -Confirmation: Run a unit test to shoot at a ship on the main players board and attempt to sink it. Check expected results for success. Run a test to look through the array of past shots to see if the AI's shots are placed in the array.
-
-As a user, I would like a primitive AI that will be able to fire on my ships so that we have a fair game.
-- Conversation: AI will solely operate off of random number generator. Check if it has already fired there and fire somewhere else if true. 
