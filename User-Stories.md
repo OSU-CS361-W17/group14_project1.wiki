@@ -8,9 +8,11 @@ As a user I want to be able to fire at my opponent so that I can advance the gam
 
 As a user I want a primitive AI that will place its own ships so that I have ships to fire at.
 Place ships randomly. 
+* Conversation: The AI will randomly place its ships within the boundaries of the game board. It will only place the 5 specific ships and will place them all in non-overlapping positions. 
+* Confirmation: Run a test to see if all 5 ships were placed in an array after the AI places them. Add unit test to determine that non of the ships overlap coordinates based on ship length.
 
-As a user, I would like a primitive AI that will be able to fire on my ships so that we have a fair game.
+As a user, I would like a primitive AI that will be able to fire on my ships so that I have a possibility of losing or winning.
 
--Conversation: AI will solely operate off of a random number generator. Check if it has already fired in that space and fire somewhere else if true. Check if random number generator is operating within the range of the 10 by 10 board.
+* Conversation: AI will solely operate off of a random number generator. Check if it has already fired in that space and fire somewhere else if true. Check if random number generator is operating within the range of the 10 by 10 board.
 
--Confirmation: Run a unit test to shoot at a ship on the main players board and attempt to sink it. Check expected results for success. Run a test to look through the array of past shots to see if the AI's shots are placed in the array.
+* Confirmation: Run a unit test to shoot at a ship on the main players board and attempt to sink it. Check expected results for success. Run a test to look through the array of past shots to see if the AI's shots are placed in the array.
